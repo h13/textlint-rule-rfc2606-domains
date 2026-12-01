@@ -4,6 +4,9 @@
 [![CI](https://github.com/h13/textlint-rule-rfc2606-domains/actions/workflows/ci.yml/badge.svg)](https://github.com/h13/textlint-rule-rfc2606-domains/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/h13/textlint-rule-rfc2606-domains/graph/badge.svg)](https://codecov.io/gh/h13/textlint-rule-rfc2606-domains)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Toolchain: mise](https://img.shields.io/badge/toolchain-mise-green.svg)](https://mise.jdx.dev/)
+[![Node.js](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fh13%2Ftextlint-rule-rfc2606-domains%2Fmain%2F.mise.toml&query=%24.tools.node&label=node&logo=nodedotjs&color=green)](https://nodejs.org/)
+[![pnpm](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fh13%2Ftextlint-rule-rfc2606-domains%2Fmain%2F.mise.toml&query=%24.tools.pnpm&label=pnpm&logo=pnpm&color=green)](https://pnpm.io/)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/12223/badge)](https://www.bestpractices.dev/projects/12223)
 
 A [textlint](https://textlint.github.io/) rule that detects
