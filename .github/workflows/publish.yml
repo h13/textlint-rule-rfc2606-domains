@@ -5,12 +5,10 @@ on:
     tags:
       - v*
 
-# publish-node needs contents: write (GitHub Release) and id-token: write
-# (npm OIDC trusted publishing). It takes no secrets.
 permissions:
   contents: write
-  id-token: write
 
 jobs:
   publish:
-    uses: h13/.github/.github/workflows/publish-node.yml@c807de1510e8d223f352555ddcbf6a1a78fe51eb # v3.1.0
+    uses: h13/.github/.github/workflows/publish-node.yml@c807de1510e8d223f352555ddcbf6a1a78fe51eb # main
+    secrets: inherit
